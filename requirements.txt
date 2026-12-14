@@ -1,0 +1,2 @@
+# Long-Tail Watchdog is stdlib-only: no third-party dependencies.
+# (Python 3.10+; developed and tested on Python 3.12.)
